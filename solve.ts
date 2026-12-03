@@ -48,7 +48,7 @@ export function solvePuzzle(
  */
 export function workBudgetFor(puzzle: Puzzle): number {
   const side = Math.max(puzzle.width, puzzle.height);
-  if (side <= 30) return 12000;
-  if (side <= 50) return 110000;
-  return 25000;
+  if (side <= 30) return 10000;
+  if (side <= 50) return 250000;
+  return 12000;
 }
